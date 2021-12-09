@@ -40,34 +40,3 @@ CeventListener just like the name says. It is possible to receive the CeventObje
 Extending the objects above it is possible to create custom events already with the managers and everything configured.
 
 <hr>
-
-#### Future changes:
-In future versions, it will be possible to manage events through the following 4 functions that can be called from any part of your program:
-
-```
-Cevent.registerEvent(<Event Name: String>,<Enable WebHooks: Boolean>,<Event Type Ex: String.class>);
-Cevent.callEvent(<Event Name: String>,<object to be sent of the same type as the event>);
-Cevent.registerListener(<Event Name: String>,<New Listener>);
-Cevent.unregisterEvent(<Event Name: String>);
-```
-
-##### Example code:
-
-```
-Cevent.registerEvent("DataCreatedEvent", false, String.class);
-
-Cevent.callEvent("DataCreatedEvent", "I'm being sent to listeners");
-
-Cevent.registerListener("DataCreatedEvent", 
-
-    new Listener() {
-	@Override
-	public void EventOccurred(String evt) {
-		System.out.println("EventOccurred!!!");
-	}	
-   };
-
-);
-
-Cevent.unregisterEvent("DataCreatedEvent");
-```
