@@ -1,4 +1,4 @@
-In future versions, it will be possible to manage events and webhooks through the following 4 functions that can be called from any part of your program:
+In future versions, it will be possible to manage events and webhooks through the following functions that can be called from any part of your program:
 
 ```
 EventManager.registerEvent(<Event Name: String>,<Event Type Ex: String.class>);
@@ -34,4 +34,4 @@ WebhookManager.registerHook("DataCreatedHook","DataCreatedEvent");
 WebhookManager.unregisterHook("DataCreatedHook");
 ```
 
-Through these 4 functions both webhooks and events will be easier to implement and manage.
+Through these functions both webhooks and events will be easier to implement and manage.
