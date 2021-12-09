@@ -1,6 +1,13 @@
 To install the library:
+<hr>
 
-Maven/POM:
+#### Requirements:<br>
+The project must be a spring boot project
+
+<hr>
+
+#### Maven/POM:
+
 ```
 <dependency>
   <groupId>io.github.julianobrl</groupId>
@@ -8,8 +15,9 @@ Maven/POM:
   <version>0.2.2</version>
 </dependency>
 ```
+<hr>
 
-Gradle:
+#### Gradle:
 ```
 implementation 'io.github.julianobrl:cardinalhooks:0.2.2'
 ```
