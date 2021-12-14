@@ -1,6 +1,3 @@
-To install the library:
-<hr>
-
 #### Requirements:<br>
 This library includes Easy-Events library 1.2.0: [Here](https://search.maven.org/artifact/io.github.julianobrl/easy-events/1.2.0/jar) 
 
