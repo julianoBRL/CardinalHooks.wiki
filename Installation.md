@@ -12,12 +12,12 @@ The project must be a spring boot project
 <dependency>
   <groupId>io.github.julianobrl</groupId>
   <artifactId>cardinalhooks</artifactId>
-  <version>0.2.2</version>
+  <version>1.4.0</version>
 </dependency>
 ```
 <hr>
 
 #### Gradle:
 ```
-implementation 'io.github.julianobrl:cardinalhooks:0.2.2'
+implementation 'io.github.julianobrl:cardinalhooks:1.4.0'
 ```
