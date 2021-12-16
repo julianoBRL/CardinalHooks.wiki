@@ -1,5 +1,5 @@
 #### Requirements:<br>
-This library includes Easy-Events library 1.2.0: [Here](https://search.maven.org/artifact/io.github.julianobrl/easy-events/1.2.0/jar) 
+This library includes Easy-Events library 1.0.0: [Here](https://search.maven.org/artifact/io.github.julianobrl/easy-events/1.0.0/jar) 
 
 <hr>
 
