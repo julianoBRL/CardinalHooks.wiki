@@ -1,6 +1,6 @@
 
 Welcome to the CardinalHooks wiki!<br>
-This wiki is for version 1.4.0
+This wiki is for version 1.5.9
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.julianobrl/cardinalhooks.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.julianobrl%22%20AND%20a:%22cardinalhooks%22)
 [![javadoc](https://javadoc.io/badge2/io.github.julianobrl/cardinalhooks/javadoc.svg)](https://javadoc.io/doc/io.github.julianobrl/cardinalhooks)
