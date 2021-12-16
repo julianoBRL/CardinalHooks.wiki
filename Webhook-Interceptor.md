@@ -2,7 +2,7 @@ This page explains how to receive what's being registered, unregistered, events/
 
 ### Explanation
 
-`@WebhookInterceptor` this annotation is required to register the class as an Interceptor.<br>
+`@WebhookInterceptor` This annotation is required to register the class as an Interceptor.<br>
 `implements Winterceptor` This implementation is required to have access to the methods when they are fired.<br>
 
 <hr>
