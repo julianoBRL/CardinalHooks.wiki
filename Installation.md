@@ -3,7 +3,7 @@ This library includes Easy-Events library 1.0.0: [Here](https://search.maven.org
 
 <hr>
 
-#### Maven/POM
+### Maven/POM
 
 ```
 <dependency>
@@ -14,7 +14,7 @@ This library includes Easy-Events library 1.0.0: [Here](https://search.maven.org
 ```
 <hr>
 
-#### Gradle
+### Gradle
 ```
 implementation 'io.github.julianobrl:cardinalhooks:1.5.9'
 ```
