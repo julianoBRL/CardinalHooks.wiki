@@ -32,3 +32,19 @@ public class DemoInterceptor implements Winterceptor {
 	public void onCallerFail(WebHook webhook) {}
 
 }
+```
+
+
+<hr>
+
+### Methods explanation
+<br>
+
+|      Methods       | Description       |
+|:--------------------------:|:---------:|
+`onRegister(WebHook evt)`| Called when a webhook is being/trying to register.<br>
+`void onUnregister(String id, String event)`| Called when a webhook is being/trying to unregister.<br>
+`onEventTriggered(String eventname, Object evt)`| Called when an event that has a registered webhook is called.<br>
+`onSendingMensage(WebHook webhook, Object msg)`| Called when a webhook is being activated and the object is being sent.<br>
+`onCallerSuccess(WebHook webhook)`| Called when a webhook is successfully activated and returns status 200.<br>
+`onCallerFail(WebHook webhook)`| Called when a webhook is called and fails returning status other than 200-299 range.
