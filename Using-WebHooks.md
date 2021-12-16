@@ -1,50 +1,59 @@
 This page explains how to create, monitor and enable web hooks in your application.<br><br>
-These webhooks use the events seen in the previous chapter, if you haven't, please see how custom events work before viewing this page
 
-#### Example code:
+### Enabling webhooks:
 
-```
-@RestController
-@RequestMapping("/DataCreatedEvent")
-public class DataCreatedEventWebHooks extends DataCreatedEvent implements HooksController<DataCreatedEvent, DataCreatedEventListener> {
+``@EnableWebhooks``
 
-}
-```
-<hr>
+To enable webhooks in your program the above annotation must be present along with the `@SpringBootApplication` annotation.
 
-#### Explanation:
-
-```
-@RestController
-@RequestMapping("/DataCreatedEvent")
-```
-These annotations define the class as a spring boot endpoint and are required.
-
-```
-public class DataCreatedEventWebHooks extends DataCreatedEvent implements HooksController<DataCreatedEvent, DataCreatedEventListener>
-```
-The `extends DateCreatedEvent` is only required to use the **fireDataCreatedEvent** function which is used to trigger the custom event.<br>
-
-`implements HooksController<DataCreatedEvent, DataCreatedEventListener>` starts the controller initializing all endpoints for registration and unregistration of endpoints that will be called after the event that is fired indicated by the `<DataCreatedEvent, DataCreatedEventListener>` these 2 attributes are created during the creation of a custom event.
-
+This annotation initializes the webhook systems and exposes 2 endpoints that are used to register and unsubscribe webhooks
 
 <hr>
 
-#### Exposed endpoints:
+### Events:
 
-##### register:
-The registration endpoint is the POST type endpoint automatically created by the `@RequestMapping("/DataCreatedEvent")` annotation and receives a json in the request body in the following format:
+Events must be registered before they can be used and must have an object that they will transmit.<br>
+My recommendation is that they should be started together with the program via the `@bean` annotation<br> and be destroyed together with the application with the `@PreDestroy` annotation. 
 
-```
-{
-     "endpoint": "http://localhost:8081/demo",
-     "requestType": "POST"
-}
-```
+	@Bean
+	protected void InitializeEvents() throws EventNotExists, EventNameExists {
+		EventManager.registerEvent(<EVENT NAME: String>, <OBJECT: class>);
+	}
 
-The **endpoint** is the url that will be called when the webhook is fired and the associated event object will be sent to the webhook it belongs to.
-The **requestType** is the type of request that will be made to the endpoint, which can be: (GET,POST,PUT and DELETE).
-And as a response the body will show a number that refers to the registered webhook id.
+	@PreDestroy
+	protected void UninitializeEvents() throws EventNotExists, EventNameExists {
+		EventManager.unregisterEvent(<EVENT NAME: String>);
+	}
 
-##### unregister:
-The unregistration endpoint is the DELETE type endpoint automatically created by the `@RequestMapping("/DataCreatedEvent")` it needs to be sent together with the id parameter that refers to the id of the webhook you want to unregister
+<hr>
+
+### Register endpoint:
+     endpoint: /wehooks
+     type: POST
+     Request Body:
+         {
+            "endpoint": "<URL>",
+            "requestType": "<GET|POST|PUT|DELETE>",
+            "eventName": "<EVENT NAME>"
+        }
+     Response:
+        {
+           "status": "Done",
+           "id": "<REGISTRED WEBHOOK ID>"
+        }
+
+<hr>
+
+### Unregister endpoint:
+     endpoint: /wehooks
+     type: DELETE
+     Request parameters:
+         id=<REGISTRED WEBHOOK ID>
+         event=<EVENT NAME>
+     Response:
+        {
+           "status": "Deleted",
+           "id": "<REGISTRED WEBHOOK ID>",
+           "event": "<EVENT NAME>"
+        }
+
