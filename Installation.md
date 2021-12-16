@@ -9,12 +9,12 @@ This library includes Easy-Events library 1.2.0: [Here](https://search.maven.org
 <dependency>
   <groupId>io.github.julianobrl</groupId>
   <artifactId>cardinalhooks</artifactId>
-  <version>1.4.0</version>
+  <version>1.5.9</version>
 </dependency>
 ```
 <hr>
 
 #### Gradle:
 ```
-implementation 'io.github.julianobrl:cardinalhooks:1.4.0'
+implementation 'io.github.julianobrl:cardinalhooks:1.5.9'
 ```
