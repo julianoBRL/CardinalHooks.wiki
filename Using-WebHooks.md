@@ -1,6 +1,6 @@
-This page explains how to create, monitor and enable web hooks in your application.<br><br>
+This page explains how to create, monitor and enable web hooks in your application.<br>
 
-### Enabling webhooks:
+### Enabling webhooks
 
 ``@EnableWebhooks``
 
@@ -10,7 +10,7 @@ This annotation initializes the webhook systems and exposes 2 endpoints that are
 
 <hr>
 
-### Events:
+### Events
 
 Events must be registered before they can be used and must have an object that they will transmit.<br>
 My recommendation is that they should be started together with the program via the `@bean` annotation<br> and be destroyed together with the application with the `@PreDestroy` annotation. 
@@ -27,7 +27,7 @@ My recommendation is that they should be started together with the program via t
 
 <hr>
 
-### Register endpoint:
+### Register endpoint
      endpoint: /wehooks
      type: POST
      Request Body:
@@ -44,7 +44,7 @@ My recommendation is that they should be started together with the program via t
 
 <hr>
 
-### Unregister endpoint:
+### Unregister endpoint
      endpoint: /wehooks
      type: DELETE
      Request parameters:
