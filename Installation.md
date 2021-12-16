@@ -1,9 +1,9 @@
-#### Requirements:<br>
+### Requirements<br>
 This library includes Easy-Events library 1.0.0: [Here](https://search.maven.org/artifact/io.github.julianobrl/easy-events/1.0.0/jar) 
 
 <hr>
 
-#### Maven/POM:
+#### Maven/POM
 
 ```
 <dependency>
@@ -14,7 +14,7 @@ This library includes Easy-Events library 1.0.0: [Here](https://search.maven.org
 ```
 <hr>
 
-#### Gradle:
+#### Gradle
 ```
 implementation 'io.github.julianobrl:cardinalhooks:1.5.9'
 ```
